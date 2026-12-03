@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/ecb-fx-rates-frankfurter-mcp",
   "title": "ECB FX Rates Frankfurter MCP",
   "description": "Live ECB reference exchange rates, currency conversion, historical FX, and FX time series.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/ecb-fx-rates-frankfurter-mcp",
     "source": "github"
