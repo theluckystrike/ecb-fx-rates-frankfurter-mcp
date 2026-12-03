@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/ecb-fx-rates-frankfurter-mcp",
   "title": "ECB FX Rates Frankfurter MCP",
-  "description": "Live European Central Bank exchange rates, currency conversion, historical FX, and time series via Frankfurter.",
+  "description": "Live ECB reference exchange rates, currency conversion, historical FX, and FX time series.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/theluckystrike/ecb-fx-rates-frankfurter-mcp",
